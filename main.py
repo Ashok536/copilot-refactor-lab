@@ -21,6 +21,7 @@ def bubble_sort(arr):
     return arr
 
 
+
 def sum_of_squares(numbers):
     """Calculate the sum of the squares of the supplied numbers.
 
